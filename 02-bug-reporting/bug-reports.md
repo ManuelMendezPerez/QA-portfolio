@@ -42,3 +42,45 @@ New
 ### Evidence
 Simulated training example. No real screenshot available.
 
+
+---
+
+## Training Example 2 - Simulated Bug Report
+
+### Bug ID
+BUG-TRAINING-002
+
+### Title
+Checkout button does not respond when clicked.
+
+### Environment
+- Operating System: Windows 11
+- Browser: Google Chrome
+- Application: Demo E-commerce Website
+
+### Preconditions
+- User is logged in.
+- At least one product is added to the shopping cart.
+
+### Steps to Reproduce
+1. Open the shopping cart.
+2. Click the Checkout button.
+3. Observe the application response.
+
+### Expected Result
+The checkout information page should load successfully.
+
+### Actual Result
+In this simulated scenario, the application does not respond.
+
+### Severity
+High
+
+### Priority
+High
+
+### Status
+Open
+
+### Evidence
+Simulated training example. No real defect confirmed.
