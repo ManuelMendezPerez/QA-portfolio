@@ -10,41 +10,60 @@
 
 ## Execution Summary
 
-| Test Case | Description | Expected Result | Actual Result | Status |
-|---|---|---|---|---|
-| TC001 | Valid login | Access inventory | Inventory displayed | PASS |
-| TC002 | Invalid username | Error message | Username/password mismatch message | PASS |
-| TC004 | Empty login fields | Username required message | Username is required | PASS |
+| Test Case | Description | Actual Result | Status |
+|---|---|---|---|
+| TC001 | Valid login | Inventory displayed | PASS |
+| TC002 | Invalid username | Error message displayed | PASS |
+| TC004 | Empty login fields | Username required message | PASS |
+| TC010 | Add product to cart | Product added successfully | PASS |
+| TC011 | Remove product from cart | Product removed successfully | PASS |
+| TC012 | Verify cart quantity | Cart badge displayed quantity 2 | PASS |
 
 ## Detailed Execution
 
 ### TC001 - Valid Login
-
 Status: PASS
 
 Actual Result:
-Successfully logged in and accessed the inventory page.
+Successfully accessed the inventory page.
 
 ### TC002 - Invalid Username
-
 Status: PASS
 
 Actual Result:
 Epic sadface: Username and password do not match any user in this service.
 
 ### TC004 - Empty Fields
-
 Status: PASS
 
 Actual Result:
 Epic sadface: Username is required.
 
+### TC010 - Add Product to Cart
+Status: PASS
+
+Actual Result:
+The selected product appeared in the shopping cart.
+
+### TC011 - Remove Product from Cart
+Status: PASS
+
+Actual Result:
+The selected product was successfully removed.
+
+### TC012 - Verify Cart Quantity
+Status: PASS
+
+Actual Result:
+The cart badge displayed quantity 2 after adding two products.
+
 ## Final Summary
 
-- Total executed test cases: 3
-- Passed: 3
+- Total executed test cases: 6
+- Passed: 6
 - Failed: 0
 - Blocked: 0
+- Pending: 9
 
-All three executed test cases passed successfully.
+All six executed test cases produced the expected results.
 
