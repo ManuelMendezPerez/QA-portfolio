@@ -33,6 +33,7 @@ I am looking for my first opportunity as a Junior QA Tester, preferably in a rem
 - Jira
 - Postman
 - GitHub
+- SQL Basic querys
 
 ## Languages
 
