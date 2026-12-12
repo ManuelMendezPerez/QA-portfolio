@@ -14,56 +14,58 @@
 |---|---|---|---|
 | TC001 | Valid login | Inventory displayed | PASS |
 | TC002 | Invalid username | Error message displayed | PASS |
-| TC004 | Empty login fields | Username required message | PASS |
-| TC010 | Add product to cart | Product added successfully | PASS |
-| TC011 | Remove product from cart | Product removed successfully | PASS |
-| TC012 | Verify cart quantity | Cart badge displayed quantity 2 | PASS |
+| TC004 | Empty login fields | Username required | PASS |
+| TC010 | Add product to cart | Product added | PASS |
+| TC011 | Remove product from cart | Product removed | PASS |
+| TC012 | Verify cart quantity | Quantity 2 displayed | PASS |
+| TC013 | Valid checkout | Checkout overview displayed | PASS |
+| TC014 | Missing checkout information | First Name required message | PASS |
+| TC015 | Checkout overview | Order summary verified | PASS |
 
 ## Detailed Execution
 
 ### TC001 - Valid Login
 Status: PASS
-
-Actual Result:
-Successfully accessed the inventory page.
+Actual Result: Successfully accessed inventory page.
 
 ### TC002 - Invalid Username
 Status: PASS
+Actual Result: Epic sadface: Username and password do not match any user in this service.
 
-Actual Result:
-Epic sadface: Username and password do not match any user in this service.
-
-### TC004 - Empty Fields
+### TC004 - Empty Login Fields
 Status: PASS
-
-Actual Result:
-Epic sadface: Username is required.
+Actual Result: Epic sadface: Username is required.
 
 ### TC010 - Add Product to Cart
 Status: PASS
-
-Actual Result:
-The selected product appeared in the shopping cart.
+Actual Result: Product successfully added to cart.
 
 ### TC011 - Remove Product from Cart
 Status: PASS
-
-Actual Result:
-The selected product was successfully removed.
+Actual Result: Product successfully removed from cart.
 
 ### TC012 - Verify Cart Quantity
 Status: PASS
+Actual Result: Cart badge displayed quantity 2.
 
-Actual Result:
-The cart badge displayed quantity 2 after adding two products.
+### TC013 - Valid Checkout
+Status: PASS
+Actual Result: Checkout overview displayed successfully.
+
+### TC014 - Missing Checkout Information
+Status: PASS
+Actual Result: Error: First Name is required.
+
+### TC015 - Verify Checkout Overview
+Status: PASS
+Actual Result: Product information and order summary verified.
 
 ## Final Summary
 
-- Total executed test cases: 6
-- Passed: 6
+- Total executed test cases: 9
+- Passed: 9
 - Failed: 0
 - Blocked: 0
-- Pending: 9
+- Pending: 6
 
-All six executed test cases produced the expected results.
-
+All nine executed test cases produced the expected results.
